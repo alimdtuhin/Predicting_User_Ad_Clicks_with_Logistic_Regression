@@ -1,0 +1,1 @@
+Place your local advertising.csv here. train.py verifies its SHA-256 before parsing. The original publisher and redistribution terms are unspecified. The reference CSV is excluded from Git. examples/batch.csv contains invented impressions.
